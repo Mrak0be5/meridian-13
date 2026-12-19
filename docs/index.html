@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-UUjbDB+LLwmePAXjDXqjBE80UNGMnJjPYn7zpCimfSg='; style-src 'sha256-T1rYEY8FP+ihmzGRe2hNT7SpFyJG+Nl/UqcL6gi7ID8='; img-src 'self'; media-src 'self'; font-src 'self'; connect-src wss://5.222.122.96:23311 wss://5.222.122.96:23312; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0d1014">
+<title>Meridian 13 · После полуночи — скачать для Windows</title>
+<meta name="description" content="Сетевой экшен для Windows. Выберите одного из двенадцати героев, соберите отряд и выйдите на смену. Два сервера в Хельсинки и отдельная тренировка.">
+<meta property="og:title" content="Meridian 13 · После полуночи">
+<meta property="og:description" content="Двенадцать персонажей. Два мира. Отряд до трёх игроков.">
+<meta property="og:image" content="https://mrak0be5.github.io/meridian-13/img/hero.webp">
+<link rel="canonical" href="https://mrak0be5.github.io/meridian-13/">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" as="font" href="unbounded.ttf" type="font/ttf" crossorigin>
+<style>
+@font-face{font-family:Golos;src:url(golostext.ttf) format('truetype');font-weight:400 900;font-display:swap}
+@font-face{font-family:Unbounded;src:url(unbounded.ttf) format('truetype');font-weight:400 900;font-display:swap}
+:root{color-scheme:dark;--base:#0d1014;--plate:#161b21;--cream:#fffaf0;--soft:#bec5cc;--mint:#8debd9;--gold:#ffbf62;--edge:#33383d;--type:Unbounded,system-ui,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--base);font:16px/1.53 Golos,system-ui,sans-serif;color:var(--cream)}
+a{color:inherit;text-underline-offset:.25em;text-decoration-color:#798782}
+a:hover,button:hover{color:var(--mint)}:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+img,video{display:block;max-width:100%;height:auto}button{font:inherit;color:inherit;cursor:pointer}
+header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.wrap{width:min(1336px,91.5%);margin:auto}
+header{padding:21px 0}.brand{display:flex;align-items:center;gap:10px;font:700 17px var(--type);letter-spacing:.045em}
+.brand img{width:37px}.brand b{color:var(--gold)}
+nav{display:flex;gap:clamp(16px,3vw,42px);font-size:14px}nav a{text-decoration:none}
+.hero{isolation:isolate;position:relative;overflow:hidden;border-radius:20px;background:#141d25}
+.hero>img{position:absolute;height:100%;width:73%;object-fit:cover;right:-4%;top:0;z-index:-2;object-position:49% 35%}
+.hero:before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#141d25 29%,#141d25c9 39%,transparent 61%),linear-gradient(0deg,#060d18b0,transparent 42%)}
+.copy{max-width:55%;padding:clamp(42px,5.6vw,82px) 0 clamp(35px,5.2vw,72px) clamp(28px,4.2vw,64px)}
+.kicker{font:600 12px/1.45 Golos,system-ui;color:var(--gold);text-transform:uppercase;letter-spacing:.156em}
+h1,h2,h3{font-family:var(--type);margin:0;font-weight:600;line-height:1.13}
+h1{font-size:clamp(51px,5.68vw,85px);letter-spacing:-.052em;line-height:1.02;margin:23px 0;text-wrap:balance}
+h1 span{display:block;color:var(--mint)}
+h2{font-size:clamp(21px,2.52vw,36px);letter-spacing:-.027em}
+p{margin:0}.copy p{font-size:clamp(16px,1.3vw,19px);max-width:392px;text-wrap:pretty;color:#e3e9e9}
+.cta{display:inline-flex;align-items:center;justify-content:center;gap:18px;font-weight:700;color:#18150e;background:var(--gold);padding:16px 27px;text-decoration:none;border-radius:8px;font-size:17px;line-height:1.25}
+.cta .arrow{font-size:24px;line-height:1.15}.cta:hover{color:#18150e;background:#ffcf88}
+.copy .cta{margin:31px 0 11px}
+.fine{color:var(--soft);font-size:14px}.copy .fine{font-size:13px}
+.resources{display:flex;gap:12px 24px;flex-wrap:wrap;font-size:15px;margin-top:22px}
+section{padding:clamp(34px,4.7vw,65px) 0;border-bottom:1px solid var(--edge);scroll-margin-top:16px}
+#worlds{padding:29px 0;display:grid;grid-template-columns:1.02fr 1fr 1fr;gap:30px;align-items:center}
+#worlds h2{font-size:19px}
+#worlds button{background:none;border:0;text-decoration:underline;text-underline-offset:4px;padding:4px 0;color:var(--soft);font-size:14px}
+#worlds button:hover{color:var(--mint)}
+.realm{border-left:1px solid var(--edge);padding-left:28px}
+.realm b{font-size:19px;display:inline-block;margin-bottom:4px}
+.status{color:var(--soft);font-size:14px}.status:before{content:'●';color:var(--gold);margin-right:8px}.status.up:before{color:var(--mint)}
+kbd{font:600 13px Golos,sans-serif;display:inline-block;white-space:nowrap;border:1px solid #536569;border-radius:5px;background:#1a2228;padding:3px 7px;color:var(--cream)}
+.cards,.cast,.steps{display:grid;gap:18px;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:27px}
+figure{margin:0}figure img{border-radius:11px;width:100%;background:#172128;aspect-ratio:16/9;object-fit:cover}
+figcaption{margin-top:9px;font-size:17px;font-weight:600}
+figure p,.steps p,.copy2 p{color:var(--soft);font-size:15px;margin-top:7px}
+.cast{grid-template-columns:repeat(6,minmax(0,1fr));gap:22px 12px;counter-reset:casting}
+.cast img{aspect-ratio:4/4.5;object-position:center 45%}
+.cast figcaption{font-size:15px;font-weight:500;display:flex;gap:8px}
+.cast figcaption:before{counter-increment:casting;content:counter(casting,decimal-leading-zero);color:var(--gold);font-variant-numeric:tabular-nums}
+.steps{gap:32px}.steps h3{font-size:17px}.steps h3 span{color:var(--mint);font:500 14px Golos;margin-right:8px}
+details{border-top:1px solid var(--edge);padding-top:17px;margin-top:28px}
+summary{cursor:pointer;color:var(--soft)}details p{font-size:14px;margin:12px 0}code{overflow-wrap:anywhere;color:var(--mint);user-select:all}
+footer{padding:30px 0 44px;color:var(--soft);font-size:14px}
+.editorial{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);align-items:center;gap:clamp(24px,5%,80px)}
+.editorial h2{margin:15px 0 17px}.editorial p{max-width:500px;line-height:1.62;font-size:16px}
+video{width:100%;background:var(--plate);aspect-ratio:16/9;border-radius:13px}
+.wardrobe{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.82fr);align-items:center;gap:clamp(28px,6%,90px)}
+.wardrobe>.copy2{padding:8px 0}.wardrobe h2{margin:14px 0 18px;font-size:clamp(25px,3vw,43px)}
+.wardrobe .copy2 p{max-width:570px;font-size:16px}
+.outfits{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:26px 0}
+.outfits label{cursor:pointer;min-height:54px;padding:12px 11px;border:1px solid #383e45;border-radius:8px;display:flex;align-items:center;gap:11px;font-size:15px;font-weight:600}
+.outfits label:hover{border-color:var(--mint)}
+.outfits label span{font-size:12px;color:#919eaa;font-variant-numeric:tabular-nums}
+.wardrobe input{clip-path:inset(50%);width:1px;height:1px;position:absolute;overflow:hidden;white-space:nowrap}
+.look{display:none;position:relative;overflow:hidden;background:var(--plate);border-radius:15px}
+.look img{aspect-ratio:1.03;object-fit:cover;object-position:center 45%;border-radius:0}
+.look figcaption{margin:0;padding:19px 22px 21px;line-height:1.55;font-size:14px;font-weight:400;color:var(--soft)}
+.look strong{display:block;color:var(--cream);font:550 18px var(--type);margin-bottom:5px}
+.look em{font-size:12px;letter-spacing:.105em;color:var(--gold);display:block;text-transform:uppercase;font-style:normal;margin-bottom:8px}
+.wardrobe{row-gap:24px}
+.tour{grid-column:1/-1;margin:0;padding:0;border:0}
+.tour summary{font-weight:550;line-height:1.55;color:var(--mint);padding:10px 0}
+.tour .selectors{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 20px}
+.tour label{cursor:pointer;min-height:44px;padding:10px 18px;font-size:15px;display:grid;place-items:center;border:1px solid var(--edge);border-radius:8px}
+.tour label:hover{color:var(--cream);border-color:var(--mint)}
+.tour figure{display:none;align-items:center;gap:clamp(15px,3vw,54px);grid-template-columns:minmax(0,2fr) minmax(225px,1fr)}
+.tour figure img{width:100%;height:auto;aspect-ratio:16/9}
+.tour figcaption{font-size:clamp(15px,1.3vw,18px);font-weight:400;line-height:1.7;margin:0;color:#e3e9e9}
+.tour .kicker{display:block;margin-bottom:12px}
+.tour figcaption>a{display:block;width:fit-content;color:var(--soft);font-size:14px;margin-top:12px}
+#studio0:checked~.selectors label[for="studio0"]{color:var(--mint);border-color:var(--mint);background:#193433}
+#studio0:focus-visible~.selectors label[for="studio0"]{outline:2px solid var(--gold);outline-offset:3px}
+#studio0:checked~.examples #seestudio0{display:grid}
+#studio1:checked~.selectors label[for="studio1"]{color:var(--mint);border-color:var(--mint);background:#193433}
+#studio1:focus-visible~.selectors label[for="studio1"]{outline:2px solid var(--gold);outline-offset:3px}
+#studio1:checked~.examples #seestudio1{display:grid}
+#studio2:checked~.selectors label[for="studio2"]{color:var(--mint);border-color:var(--mint);background:#193433}
+#studio2:focus-visible~.selectors label[for="studio2"]{outline:2px solid var(--gold);outline-offset:3px}
+#studio2:checked~.examples #seestudio2{display:grid}
+#studio3:checked~.selectors label[for="studio3"]{color:var(--mint);border-color:var(--mint);background:#193433}
+#studio3:focus-visible~.selectors label[for="studio3"]{outline:2px solid var(--gold);outline-offset:3px}
+#studio3:checked~.examples #seestudio3{display:grid}
+@media(max-width:760px){.tour figure{grid-template-columns:minmax(0,1fr)}.tour .selectors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.tour label{font-size:14px;padding:8px 6px}}
+#fit0:checked~.copy2 label[for="fit0"]{background:#1b3333;color:#b8fff0;border-color:var(--mint)}
+#fit0:checked~.copy2 label[for="fit0"] span{color:var(--mint)}
+#fit0:focus-visible~.copy2 label[for="fit0"]{outline:2px solid var(--gold);outline-offset:3px}
+#fit0:checked~.look-stage #showfit0{display:block}
+#fit1:checked~.copy2 label[for="fit1"]{background:#1b3333;color:#b8fff0;border-color:var(--mint)}
+#fit1:checked~.copy2 label[for="fit1"] span{color:var(--mint)}
+#fit1:focus-visible~.copy2 label[for="fit1"]{outline:2px solid var(--gold);outline-offset:3px}
+#fit1:checked~.look-stage #showfit1{display:block}
+#fit2:checked~.copy2 label[for="fit2"]{background:#1b3333;color:#b8fff0;border-color:var(--mint)}
+#fit2:checked~.copy2 label[for="fit2"] span{color:var(--mint)}
+#fit2:focus-visible~.copy2 label[for="fit2"]{outline:2px solid var(--gold);outline-offset:3px}
+#fit2:checked~.look-stage #showfit2{display:block}
+#fit3:checked~.copy2 label[for="fit3"]{background:#1b3333;color:#b8fff0;border-color:var(--mint)}
+#fit3:checked~.copy2 label[for="fit3"] span{color:var(--mint)}
+#fit3:focus-visible~.copy2 label[for="fit3"]{outline:2px solid var(--gold);outline-offset:3px}
+#fit3:checked~.look-stage #showfit3{display:block}
+#fit4:checked~.copy2 label[for="fit4"]{background:#1b3333;color:#b8fff0;border-color:var(--mint)}
+#fit4:checked~.copy2 label[for="fit4"] span{color:var(--mint)}
+#fit4:focus-visible~.copy2 label[for="fit4"]{outline:2px solid var(--gold);outline-offset:3px}
+#fit4:checked~.look-stage #showfit4{display:block}
+#fit5:checked~.copy2 label[for="fit5"]{background:#1b3333;color:#b8fff0;border-color:var(--mint)}
+#fit5:checked~.copy2 label[for="fit5"] span{color:var(--mint)}
+#fit5:focus-visible~.copy2 label[for="fit5"]{outline:2px solid var(--gold);outline-offset:3px}
+#fit5:checked~.look-stage #showfit5{display:block}
+#fit6:checked~.copy2 label[for="fit6"]{background:#1b3333;color:#b8fff0;border-color:var(--mint)}
+#fit6:checked~.copy2 label[for="fit6"] span{color:var(--mint)}
+#fit6:focus-visible~.copy2 label[for="fit6"]{outline:2px solid var(--gold);outline-offset:3px}
+#fit6:checked~.look-stage #showfit6{display:block}
+#fit7:checked~.copy2 label[for="fit7"]{background:#1b3333;color:#b8fff0;border-color:var(--mint)}
+#fit7:checked~.copy2 label[for="fit7"] span{color:var(--mint)}
+#fit7:focus-visible~.copy2 label[for="fit7"]{outline:2px solid var(--gold);outline-offset:3px}
+#fit7:checked~.look-stage #showfit7{display:block}
+@media(max-width:980px){
+.cast{grid-template-columns:repeat(4,1fr)}.realm{padding-left:16px}#worlds{gap:12px}.realm b{font-size:17px}#worlds h2{font-size:17px}.copy{padding:44px 24px;max-width:54%}.cta{font-size:16px;padding:16px}.steps{gap:17px}.steps h3{font-size:15px}.outfits{margin:20px 0}.outfits label{font-size:14px;gap:8px}.look img{aspect-ratio:.86}}
+@media(max-width:760px){
+.wrap{width:92%}.brand{font-size:14px;gap:6px}.brand img{width:26px}header{padding:15px 0}nav{font-size:13px}nav a:not(:last-child){display:none}
+.hero{display:flex;flex-direction:column;border-radius:16px}.hero>img{width:100%;height:auto;position:relative;right:auto;aspect-ratio:16/10;object-position:50% center}
+.hero:before{background:linear-gradient(0deg,#141d25,transparent);height:26vw;top:calc(57.5vw - 26vw + 1px)}.copy{padding:0 20px 26px;max-width:100%;margin-top:-17px}
+h1{font-size:clamp(32px,9vw,54px);margin:13px 0}.copy p{max-width:100%}.copy .cta{display:flex;width:100%;margin:22px 0 10px}.copy .fine{text-align:center}.kicker{font-size:11px}.resources{font-size:14px;gap:12px 18px;margin-top:16px}.resources a:last-child{display:none}
+#worlds{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 10px;padding:24px 0}#worlds>div:first-child{grid-column:span 2;display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+#worlds .realm{padding:0;border-left:0}.status{font-size:13px}.realm .row{gap:4px 8px;align-items:baseline}.cards,.steps,.editorial,.wardrobe{grid-template-columns:1fr;gap:23px}
+.steps h3{font-size:17px}.cast{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px 8px}.cast figcaption{font-size:13px;gap:5px}.row{gap:9px}.fine{font-size:13px}.editorial .copy2{grid-row:1}.wardrobe .copy2{padding:0}
+.outfits{gap:7px;margin:18px 0}.outfits label{min-height:42px;padding:9px 10px}.look img{aspect-ratio:1.05}.look figcaption{font-size:13px;padding:14px 16px}.look strong{font-size:16px}.wardrobe h2{font-size:24px}.copy2 p,.wardrobe .copy2 p{font-size:15px}}
+@media(max-width:380px){.cast{grid-template-columns:repeat(2,1fr)}.brand{font-size:13px}.cta{font-size:15px}.realm kbd{font-size:11px}.outfits label{font-size:13px;gap:6px;padding:8px}.resources{font-size:13px}.copy{padding-left:14px;padding-right:14px}}
+@media(max-width:315px){.outfits{grid-template-columns:1fr}.cta .arrow,nav{display:none}.cta{font-size:13px}.copy .fine{font-size:11px}.hero h1{font-size:28px}}
+</style></head>
+<body><div class="wrap">
+<header><div class="brand"><img alt="" src="icon.svg" width="34" height="34">MERIDIAN <b>13</b></div><nav><a href="#worlds">Миры</a><a href="#looks">Ателье</a><a href="#cast">Персонажи</a><a href="#start">Как играть</a></nav></header>
+<main><div class="hero"><img fetchpriority="high" src="img/hero.webp" alt="Вега складывает сердце руками в галерее торгового центра" width="1800" height="1012">
+<div class="copy"><div class="kicker">Сетевой экшен &nbsp; / &nbsp; 13.0.0</div><h1>После <span>полуночи</span></h1>
+<p>Соберите отряд до трёх человек, заберите груз из торгового центра и уйдите от погони. Или выйдите на смену в патруле.</p>
+<a class="cta" href="https://github.com/Mrak0be5/meridian-13/releases/download/v13.0.0/Meridian-13-Windows.zip"><span aria-hidden="true" class="arrow">↓</span> Скачать для Windows</a>
+<div class="fine">Windows x64 &nbsp; · &nbsp; ZIP, 1,95 ГБ &nbsp; · &nbsp; Unreal Engine 5.9</div>
+<div class="resources"><a href="https://github.com/Mrak0be5/meridian-13/releases/download/v13.0.0/Meridian-13-Guide.pdf">Руководство в PDF</a><a href="https://github.com/Mrak0be5/meridian-13/releases/download/v13.0.0/Meridian-13-Movement.mp4">84 сцены · 5:06</a><a href="https://github.com/Mrak0be5/meridian-13/releases/tag/v13.0.0">GitHub</a></div>
+</div></div>
+<section id="worlds"><div><h2>Миры в Хельсинки</h2><button id="refresh" type="button">Проверить связь</button></div>
+<div class="realm"><div class="row"><b>Гавань</b><kbd>F2 → F4 → Enter</kbd></div><p class="status" role="status" id="harbor">Проверяем связь…</p></div>
+<div class="realm"><div class="row"><b>Маяк</b><kbd>F2 → F5 → Enter</kbd></div><p class="status" role="status" id="beacon">Проверяем связь…</p></div></section>
+<section id="start"><h2>Первая смена</h2>
+<div class="steps"><div><h3><span>01</span>Распакуйте ZIP</h3><p>Откройте <b>Meridian 13.exe</b> в новой папке с распакованной игрой. Для запуска без проверки обновлений используйте <b>Meridian.exe</b>.</p></div>
+<div><h3><span>02</span>Выберите мир</h3><p>Для игры с друзьями выберите один мир через <kbd>F2</kbd>. У каждого мира свой профиль и склад. Для одиночной тренировки нажмите <kbd>F2 → F3</kbd>.</p></div>
+<div><h3><span>03</span>Начните смену</h3><p>В меню «Смена» выберите героя через <kbd>PgUp</kbd> и <kbd>PgDn</kbd>. Нажмите <kbd>1</kbd> и <kbd>Enter</kbd>, чтобы играть за горожанина. Чтобы перейти в лобби торгового центра, нажмите <kbd>Esc</kbd>.</p></div></div>
+<details><summary>Как войти вместе с друзьями</summary>
+<p>Выберите один и тот же мир. В меню района откройте отряд клавишей <kbd>P</kbd>, нажмите <kbd>C</kbd> и передайте другу шестизначный код. Друг открывает отряд через <kbd>P</kbd>, вводит код и нажимает <kbd>Enter</kbd>.</p>
+<p>Вернитесь в «Смену», выберите одну сторону и подтвердите вход каждый за себя. В отряд можно взять двух друзей.</p></details>
+<details><summary>Что нужно для запуска и как проверить загрузку</summary>
+<p>Windows x64, видеокарта с DirectX 12 и Shader Model 6, <a href="https://aka.ms/vc14/vc_redist.x64.exe">Microsoft Visual C++ x64</a>. На архив и распакованные файлы уйдёт около 4,07 ГБ. Оставьте дополнительное место для обновлений. Unreal Engine устанавливать не нужно.</p>
+<p>В игре есть перестрелки и кровь. В настройках <kbd>Shift + F12</kbd> нажмите <kbd>V</kbd>, чтобы скрыть кровь или изменить интенсивность повреждений. Отделение кистей и стоп по умолчанию выключено.</p>
+<p>SHA-256 · Meridian-13-Windows.zip</p><code>eff2ccb44d0a9a89af623cbbe1b8ef81d3963c97b03bd09569df6f84689dfb3a</code>
+<p><a href="https://github.com/Mrak0be5/meridian-13/releases/download/v13.0.0/SHA256.txt">Контрольные суммы всех файлов выпуска</a> · Все клавиши перечислены в PLAY.txt.</p></details></section>
+<section class="wardrobe" id="looks" aria-labelledby="outfitHeading">
+<input type="radio" name="look" aria-controls="showfit0" id="fit0"><input type="radio" name="look" aria-controls="showfit1" id="fit1"><input type="radio" name="look" aria-controls="showfit2" id="fit2" checked><input type="radio" name="look" aria-controls="showfit3" id="fit3"><input type="radio" name="look" aria-controls="showfit4" id="fit4"><input type="radio" name="look" aria-controls="showfit5" id="fit5"><input type="radio" name="look" aria-controls="showfit6" id="fit6"><input type="radio" name="look" aria-controls="showfit7" id="fit7">
+<div class="copy2"><div class="kicker">Силуэт &nbsp; / &nbsp; 08 коллекций</div><h2 id="outfitHeading">Выберите свой стиль</h2>
+<p>Примерьте восемь образов из игры. В ателье можно по отдельности менять верх, низ, обувь и куртку, подобрать украшения, причёску и походку.</p>
+<div class="outfits"><label for="fit0"><span>01</span>Уличный люкс</label><label for="fit1"><span>02</span>Байкер</label><label for="fit2"><span>03</span>Ночной клуб</label><label for="fit3"><span>04</span>Тактика</label><label for="fit4"><span>05</span>Спорт</label><label for="fit5"><span>06</span>Деловой</label><label for="fit6"><span>07</span>Пляж</label><label for="fit7"><span>08</span>Андеграунд</label></div>
+<p>В лобби ТЦ нажмите <kbd>F1</kbd>. Листайте разделы клавишами <kbd>PgUp</kbd> и <kbd>PgDn</kbd>. Нажмите <kbd>Enter</kbd>, чтобы сохранить образ в выбранном мире.</p></div>
+<div class="look-stage" aria-live="polite"><figure class="look" id="showfit0"><img width="1504" height="846" alt="Комплект № 3 в ателье" loading="lazy" src="img/fit0.webp"><figcaption><em>Образ 03 &nbsp; / &nbsp; Уличный люкс</em><strong>Топ в рубчик</strong>Чиносы с кантом · Кроссовки «Милано» · Короткий тренч</figcaption></figure><figure class="look" id="showfit1"><img width="1504" height="846" alt="Комплект № 5 в ателье" loading="lazy" src="img/fit1.webp"><figcaption><em>Образ 05 &nbsp; / &nbsp; Байкер</em><strong>Майка «Ралли»</strong>Мотоджинсы · Мотоботы · Косуха «Ночь»</figcaption></figure><figure class="look" id="showfit2"><img width="1504" height="846" alt="Комплект № 9 в ателье" loading="lazy" src="img/fit2.webp"><figcaption><em>Образ 09 &nbsp; / &nbsp; Ночной клуб</em><strong>Атласное бюстье</strong>Юбка «Нуар» · Туфли на каблуке · Болеро</figcaption></figure><figure class="look" id="showfit3"><img width="1504" height="846" alt="Комплект № 13 в ателье" loading="lazy" src="img/fit3.webp"><figcaption><em>Образ 13 &nbsp; / &nbsp; Тактика</em><strong>Термолонгслив</strong>Полевые брюки · Берцы · Лёгкая разгрузка</figcaption></figure><figure class="look" id="showfit4"><img width="1504" height="846" alt="Комплект № 17 в ателье" loading="lazy" src="img/fit4.webp"><figcaption><em>Образ 17 &nbsp; / &nbsp; Спорт</em><strong>Теннисный топ</strong>Теннисная юбка · Кроссовки «Тур» · Укороченная ветровка</figcaption></figure><figure class="look" id="showfit5"><img width="1504" height="846" alt="Комплект № 21 в ателье" loading="lazy" src="img/fit5.webp"><figcaption><em>Образ 21 &nbsp; / &nbsp; Деловой</em><strong>Шёлковая блуза</strong>Юбка-карандаш · Лодочки · Пиджак «Монако»</figcaption></figure><figure class="look" id="showfit6"><img width="1504" height="846" alt="Комплект № 26 в ателье" loading="lazy" src="img/fit6.webp"><figcaption><em>Образ 26 &nbsp; / &nbsp; Пляж</em><strong>Лиф «Ривьера»</strong>Плавки с высокой талией · Сандалии · Кимоно</figcaption></figure><figure class="look" id="showfit7"><img width="1504" height="846" alt="Комплект № 28 в ателье" loading="lazy" src="img/fit7.webp"><figcaption><em>Образ 28 &nbsp; / &nbsp; Андеграунд</em><strong>Двойной ремень</strong>Рваный деним · Платформы · Оверсайз «Метро»</figcaption></figure></div>
+<details class="tour"><summary>Как настроить героя и снять портрет</summary><div role="group" aria-label="Четыре шага в ателье"><input type="radio" name="studio" id="studio0" aria-controls="seestudio0" checked><input type="radio" name="studio" id="studio1" aria-controls="seestudio1"><input type="radio" name="studio" id="studio2" aria-controls="seestudio2"><input type="radio" name="studio" id="studio3" aria-controls="seestudio3"><div class="selectors"><label for="studio0">Силуэт</label><label for="studio1">Лицо</label><label for="studio2">Свет и поза</label><label for="studio3">Фотография</label></div><div class="examples" aria-live="polite"><figure id="seestudio0"><a href="img/studio0.webp" aria-label="Открыть крупнее. Настройка фигуры в ателье"><img width="1728" height="972" loading="lazy" src="img/studio0.webp" alt="Настройка фигуры в ателье"></a><figcaption><span class="kicker">Шаг 1 из 4</span>Откройте ателье клавишей <kbd>F1</kbd> в лобби ТЦ. Клавишами <kbd>PgUp</kbd> и <kbd>PgDn</kbd> перейдите к фигуре. Меняйте пропорции стрелками или потяните за ползунок.<a href="img/studio0.webp">Увеличить кадр</a></figcaption></figure><figure id="seestudio1"><a href="img/studio1.webp" aria-label="Открыть крупнее. Крупный план Веги и настройка черт лица"><img width="1728" height="972" loading="lazy" src="img/studio1.webp" alt="Крупный план Веги и настройка черт лица"></a><figcaption><span class="kicker">Шаг 2 из 4</span>Выберите «Лицо и волосы». Приблизьте лицо колёсиком и поверните его клавишами <kbd>Q</kbd> и <kbd>E</kbd>. Нажмите <kbd>Enter</kbd>, чтобы сохранить образ в этом мире.<a href="img/studio1.webp">Увеличить кадр</a></figcaption></figure><figure id="seestudio2"><a href="img/studio2.webp" aria-label="Открыть крупнее. Фотостудия с выбором момента и освещения"><img width="1728" height="972" loading="lazy" src="img/studio2.webp" alt="Фотостудия с выбором момента и освещения"></a><figcaption><span class="kicker">Шаг 3 из 4</span>В ателье нажмите <kbd>F4</kbd>. Выберите движение стрелками влево и вправо, нажмите пробел для паузы. Запятая и точка сдвигают позу на один кадр. Клавиша <kbd>L</kbd> меняет свет.<a href="img/studio2.webp">Увеличить кадр</a></figcaption></figure><figure id="seestudio3"><a href="img/studio3.webp" aria-label="Открыть крупнее. Снимок персонажа без интерфейса"><img width="1728" height="972" loading="lazy" src="img/studio3.webp" alt="Снимок персонажа без интерфейса"></a><figcaption><span class="kicker">Шаг 4 из 4</span>Нажмите <kbd>N</kbd>. Снимок без интерфейса сохранится в папке Photos вашего профиля на компьютере. Клавиша <kbd>Esc</kbd> вернёт вас к примерке.<a href="img/studio3.webp">Увеличить кадр</a></figcaption></figure></div></div></details>
+</section>
+<section class="editorial" id="motion">
+<video aria-label="Образы и жесты в Meridian 13, без звука" controls muted playsinline preload="none" poster="img/hero.webp" width="1152" height="648" src="showcase.mp4"></video>
+<div class="copy2"><div class="kicker">В движении &nbsp; / &nbsp; 60 кадров в секунду</div>
+<h2>Встретьтесь в городе</h2><p>Помашите другу, пригласите его на танец или отправьте воздушный поцелуй. Остановитесь, освободите руки и нажмите <kbd>.</kbd> в английской раскладке. Клавиши <kbd>A</kbd> и <kbd>D</kbd> переключают группы.</p>
+<p>В ателье откройте фотостудию клавишей <kbd>F4</kbd>. Пробел остановит движение, а <kbd>N</kbd> сохранит снимок без интерфейса.</p>
+<div class="resources"><a href="https://github.com/Mrak0be5/meridian-13/releases/download/v13.0.0/Meridian-13-Movement.mp4">Полное видео с главами · 5:06</a></div>
+</div></section>
+<section id="cast"><div class="row"><h2>12 персонажей</h2><span class="fine">Галерея в лобби ТЦ &nbsp; <kbd>F1 → P</kbd></span></div>
+<div class="cast"><figure><img alt="Вега" loading="lazy" src="img/cast0.webp" width="672" height="420"><figcaption>Вега</figcaption></figure><figure><img alt="Крус" loading="lazy" src="img/cast1.webp" width="672" height="420"><figcaption>Крус</figcaption></figure><figure><img alt="Нина" loading="lazy" src="img/cast2.webp" width="672" height="420"><figcaption>Нина</figcaption></figure><figure><img alt="Харбор" loading="lazy" src="img/cast3.webp" width="672" height="420"><figcaption>Харбор</figcaption></figure><figure><img alt="Вайпер" loading="lazy" src="img/cast4.webp" width="672" height="420"><figcaption>Вайпер</figcaption></figure><figure><img alt="Сэйбл" loading="lazy" src="img/cast5.webp" width="672" height="420"><figcaption>Сэйбл</figcaption></figure><figure><img alt="Мако" loading="lazy" src="img/cast6.webp" width="672" height="420"><figcaption>Мако</figcaption></figure><figure><img alt="Айрис" loading="lazy" src="img/cast7.webp" width="672" height="420"><figcaption>Айрис</figcaption></figure><figure><img alt="Флинт" loading="lazy" src="img/cast8.webp" width="672" height="420"><figcaption>Флинт</figcaption></figure><figure><img alt="Рук" loading="lazy" src="img/cast9.webp" width="672" height="420"><figcaption>Рук</figcaption></figure><figure><img alt="Люмен" loading="lazy" src="img/cast10.webp" width="672" height="420"><figcaption>Люмен</figcaption></figure><figure><img alt="Эхо" loading="lazy" src="img/cast11.webp" width="672" height="420"><figcaption>Эхо</figcaption></figure></div></section>
+<section><div class="row"><h2>В игре</h2><span class="fine">Кадры из Unreal Engine 5.9</span></div><div class="cards">
+<figure><img loading="lazy" src="img/team.webp" alt="Напарники передают груз в торговом центре" width="900" height="506"><figcaption>Работа в паре</figcaption><p>Один участник держит посылку, другой принимает. В лобби ТЦ откройте F1 → F3 → 5, чтобы посмотреть передачу в замедлении.</p></figure>
+<figure><img loading="lazy" src="img/port.webp" alt="Порт и набережная на закате" width="900" height="506"><figcaption>Пять причалов</figcaption><p>Войдите в воду у лестницы. Ныряйте, следите за запасом воздуха и выбирайте, где подняться на берег.</p></figure>
+<figure><img loading="lazy" src="img/casino.webp" alt="Вход в казино вечером" width="900" height="506"><figcaption>Городские операции</figcaption><p>Договоритесь, кто поведёт машину. В торговом центре повреждённые светильники гасят свет, а патруль на улице может заметить следы раненого.</p></figure>
+</div></section></main>
+<footer><span>MERIDIAN 13 &nbsp; / &nbsp; После полуночи</span><a href="https://github.com/Mrak0be5/meridian-13/releases/tag/v13.0.0">Файлы на GitHub</a><a href="https://mrak0be5.github.io/meridian-12/">Meridian 12</a></footer>
+</div>
+<script>
+'use strict';
+const refresh=document.getElementById('refresh');
+function readWorld(id,port) {
+ const label=document.getElementById(id);
+ label.textContent='Проверяем связь…';
+ label.classList.remove('up');
+ return new Promise(resolve=>{
+  let socket,done=false;
+  const timer=setTimeout(()=>finish(null),9000);
+  function finish(state){
+   if(done)return;
+   done=true;clearTimeout(timer);
+   if(socket)socket.close();
+   if(state&&state.version===13&&state.protocol===3&&state.capacity===100&&Number.isInteger(state.players)&&state.players>=0&&state.players<=state.capacity){
+    label.classList.add('up');label.textContent='В сети · '+state.players+' из '+state.capacity;
+   }else label.textContent='Нет ответа из браузера';
+   resolve();
+  }
+  try{
+   socket=new WebSocket('wss://5.222.122.96:'+port+'/atrium');
+   socket.onopen=()=>socket.send(JSON.stringify({protocol:3,pass:'',health:true}));
+   socket.onmessage=event=>{try{finish(JSON.parse(event.data))}catch{finish(null)}};
+   socket.onerror=socket.onclose=()=>finish(null);
+  }catch{finish(null)}
+ });
+}
+async function statusCheck(){
+ refresh.disabled=true;
+ try{await Promise.all([readWorld('harbor',23311),readWorld('beacon',23312)])}
+ finally{refresh.disabled=false}
+}
+refresh.addEventListener('click',statusCheck);
+statusCheck();
+</script></body></html>
